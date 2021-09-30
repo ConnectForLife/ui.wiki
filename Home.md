@@ -1,0 +1,1 @@
+Connect for Life documentation is available [here](https://github.com/ConnectForLife/cfl-distribution/wiki).
